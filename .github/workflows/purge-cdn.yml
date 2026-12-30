@@ -1,0 +1,16 @@
+name: Purge jsDelivr CDN Cache
+on:
+  push:
+    branches: [main]
+    paths:
+      - version.json
+  workflow_dispatch:
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge jsDelivr cache for version.json
+        run: |
+          curl -fsSL "https://purge.jsdelivr.net/gh/ccandy0610/xiaoxi-lifeafter-update@main/version.json"
+          echo ""
