@@ -1,0 +1,10 @@
+{
+  "version_code": 6,
+  "version_name": "3.2.1",
+  "title": "小夕 3.2.1（最新）",
+  "notes": "1. 已取消充值密钥，商城/会员/内购默认开放\n2. 修复三系 48 项基础天赋升级与快乐 101 主线\n3. 新增启动器检查更新与一键跳转网盘功能",
+  "url": "https://pan.quark.cn/s/9aca00ed103e",
+  "patch_version": 0,
+  "patch_url": "",
+  "patch_sha256": ""
+}
